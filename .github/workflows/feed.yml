@@ -30,6 +30,9 @@ jobs:
         env:
           SOURCE_URL: ${{ secrets.SOURCE_URL }}
           IOF_MODE: full
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
 
   deploy:
     needs: build
